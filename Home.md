@@ -1,1 +1,1 @@
-Welcome to the atmega-temp-sensor wiki!
+Welcome to the Atmega temperature sensor wiki!

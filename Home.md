@@ -9,4 +9,6 @@ Atmega328P with:
 
 ![](https://i.ibb.co/dpnbjm5/IMG-20190310-095524-HHT.jpg)
 
-1-Wire bus logic analyzer 
+Analog discover 2 logic analyzer 1-wire bus read scratchpad operation from temperature sensor
+
+![](https://i.ibb.co/bQDGgnZ/waveform-1-wire.jpg)

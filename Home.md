@@ -1,6 +1,6 @@
 Welcome to the Atmega temperature sensor wiki!
 
-Atmega328P with temperature sensor DS18B20 over 1-wire bus and Nokia 5110 display.
+Atmega328P with temperature sensor DS18B20 over 1-wire bus and Nokia5110 display.
 
 ![](https://i.ibb.co/R6qPL29/IMG-20190310-114505-HHT.jpg)
 
